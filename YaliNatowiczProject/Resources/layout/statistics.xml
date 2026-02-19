@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@drawable/bg_caramel">
+	<Button
+		android:layout_width="400dp"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="10dp"
+		android:layout_gravity="center"
+		android:backgroundTint="#FFFFFF"
+	    android:text="BACK TO HOME PAGE"
+		android:textSize="19sp"
+		android:fontFamily="@font/sm_regular"
+		android:textColor="#E08040"
+		android:stateListAnimator="@null"
+		android:id="@+id/bthomestats"/>
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="50dp"
+		android:textSize="20sp"
+		android:fontFamily="@font/sm_light"
+		android:textColor="#FFFFFF"
+		android:id="@+id/tvbestscore"
+		android:stateListAnimator="@null"
+		android:textStyle="bold" />
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="1dp"
+		android:layout_marginBottom="30dp"
+		android:text="Scoreboard"
+		android:textSize="54sp"
+		android:fontFamily="@font/sm_light"
+		android:textColor="#FFFFFF"
+		android:id="@+id/tvheader"
+		android:textStyle="bold" />
+	<ListView
+		android:layout_width="350dp"
+		android:layout_gravity="center"
+		android:layout_height="400dp"
+		android:layout_marginTop="50dp"
+		android:id="@+id/lvleaders"/>
+	<LinearLayout
+		android:layout_width="370dp"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal">
+		<TextView
+			android:layout_width="60dp"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="20dp"
+			android:layout_marginLeft="30dp"
+			android:text ="SCORE"
+			android:textSize="24sp"
+			android:fontFamily="@font/sm_regular"
+			android:textColor="#FFFFFF"
+			android:id="@+id/tvheadscore"/>
+		<TextView
+			android:layout_width="wrap_content"
+		    android:layout_height="wrap_content"
+		    android:layout_marginLeft="18dp"
+			android:layout_marginRight="25dp"
+		    android:layout_marginTop="20dp"
+			android:text ="NAME"
+		    android:textSize="24sp"
+			android:fontFamily="@font/sm_regular"
+			android:textColor="#FFFFFF"
+			android:id="@+id/tvheadusername"/>
+		<View
+	        android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="20dp"
+			android:text ="RANK"
+			android:textSize="24sp"
+			android:fontFamily="@font/sm_regular"
+			android:textColor="#FFFFFF"
+			android:id="@+id/tvheadrank"/>
+	</LinearLayout>
+</LinearLayout>
+
+

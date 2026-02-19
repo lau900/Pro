@@ -1,0 +1,359 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|c:\\users\\yaheli\\desktop\\yalinatowiczproject\\yalinatowiczproject\\movehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\movehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\gamemap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\gamemap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\assets\\map.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\assets\\map.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\edit_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\edit_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\statsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\statsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\settingsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\settingsactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\soundhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\soundhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\firebasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\firebasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\gameactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\gameactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\statistics.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\statistics.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\leaderboard_item.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\leaderboard_item.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\activity_main.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\activity_main.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\assets\\aboutassets.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\assets\\aboutassets.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\lost_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\lost_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\registration_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\registration_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\yalinatowiczproject\\resources\\layout\\pause_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA2FB06-D835-42BD-A75E-DDBF739D7076}|YaliNatowiczProject\\YaliNatowiczProject.csproj|solutionrelative:yalinatowiczproject\\resources\\layout\\pause_dialog.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Map.txt",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Assets\\Map.txt",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Assets\\Map.txt",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Assets\\Map.txt",
+              "RelativeToolTip": "YaliNatowiczProject\\Assets\\Map.txt",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-25T12:21:39.219Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "settings.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\settings.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\settings.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\settings.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\settings.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-26T16:06:27.645Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatsActivity.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\StatsActivity.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\StatsActivity.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\StatsActivity.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\StatsActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:45:05.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "edit_dialog.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\edit_dialog.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\edit_dialog.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\edit_dialog.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\edit_dialog.xml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-26T16:22:06.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MoveHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\MoveHelper.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\MoveHelper.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\MoveHelper.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\MoveHelper.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwGAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T10:39:20.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameMap.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\GameMap.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\GameMap.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\GameMap.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\GameMap.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAwKUBAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:52:19.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Player.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Player.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Player.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\Player.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAQwEkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T21:28:13.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tile.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Tile.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Tile.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Tile.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\Tile.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:31:27.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\MainActivity.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\MainActivity.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\MainActivity.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwBUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:41:03.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\User.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\User.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\User.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:17:43.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SettingsActivity.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\SettingsActivity.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\SettingsActivity.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\SettingsActivity.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\SettingsActivity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:45:36.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SoundHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\SoundHelper.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\SoundHelper.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\SoundHelper.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\SoundHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:04:54.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FireBaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\FireBaseHelper.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\FireBaseHelper.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\FireBaseHelper.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\FireBaseHelper.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwDgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:50:29.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GameActivity.cs",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\GameActivity.cs",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\GameActivity.cs",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\GameActivity.cs",
+              "RelativeToolTip": "YaliNatowiczProject\\GameActivity.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:45:55.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "statistics.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\statistics.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\statistics.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\statistics.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\statistics.xml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-04T12:04:30.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "leaderboard_item.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\leaderboard_item.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\leaderboard_item.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\leaderboard_item.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\leaderboard_item.xml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-04T12:11:55.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "activity_main.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\activity_main.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\activity_main.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\activity_main.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\activity_main.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-20T12:41:23.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AboutAssets.txt",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Assets\\AboutAssets.txt",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Assets\\AboutAssets.txt",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Assets\\AboutAssets.txt",
+              "RelativeToolTip": "YaliNatowiczProject\\Assets\\AboutAssets.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-25T12:20:39.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "pause_dialog.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\pause_dialog.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\pause_dialog.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\pause_dialog.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\pause_dialog.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-27T15:56:20.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "lost_dialog.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\lost_dialog.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\lost_dialog.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\lost_dialog.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\lost_dialog.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-27T16:18:22.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "registration_dialog.xml",
+              "DocumentMoniker": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\registration_dialog.xml",
+              "RelativeDocumentMoniker": "YaliNatowiczProject\\Resources\\layout\\registration_dialog.xml",
+              "ToolTip": "C:\\Users\\Yaheli\\Desktop\\YaliNatowiczProject\\YaliNatowiczProject\\Resources\\layout\\registration_dialog.xml",
+              "RelativeToolTip": "YaliNatowiczProject\\Resources\\layout\\registration_dialog.xml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-26T13:38:55.903Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

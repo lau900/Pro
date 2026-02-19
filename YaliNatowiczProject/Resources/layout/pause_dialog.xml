@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="265dp"
+	android:background="@drawable/bg_caramel">
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="44dp"
+		android:text="GAME PAUSED"
+		android:textSize="60sp"
+		android:textColor="#FFFFFF"
+		android:fontFamily="@font/sm_extralight"
+		android:id="@+id/tvexit"/>
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="2dp"
+		android:gravity="center"
+		android:textSize="26sp"
+		android:textColor="#FFFFFF"
+		android:fontFamily="@font/sm_regular"
+		android:id="@+id/tvtempgamescore"/>
+	<LinearLayout
+		android:orientation="horizontal"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="35dp"
+		android:layout_marginBottom="20dp">
+		<Button
+			android:layout_width="150dp"
+			android:layout_height="wrap_content"
+			android:textSize="25sp"
+			android:layout_marginLeft="38dp"
+			android:backgroundTint="#E08040"
+			android:text="END GAME"
+			android:fontFamily="@font/sm_light"
+			android:textColor="#FFFFFF"
+			android:stateListAnimator="@null"
+			android:id="@+id/btendgame"/>
+		<Button
+			android:layout_width="150dp"
+			android:layout_height="wrap_content"
+			android:textSize="25sp"
+			android:backgroundTint="#E08040"
+			android:text="RESUME"
+			android:fontFamily="@font/sm_light"
+			android:textColor="#FFFFFF"
+			android:stateListAnimator="@null"
+			android:id="@+id/btresume"/>
+	</LinearLayout>
+</LinearLayout>

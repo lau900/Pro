@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+		xmlns:app="http://schemas.android.com/apk/res-auto"
+		android:orientation="vertical"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:background="#E08040">
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:layout_marginTop="40dp"
+			android:text="EDIT USER'S USER"
+			android:textSize="50sp"
+			android:textColor="#FFFFFF"
+			android:fontFamily="@font/sm_regular"
+			android:id="@+id/tvedit"/>
+		<EditText
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginLeft="25dp"
+			android:layout_marginRight="25dp"
+			android:layout_marginTop="20dp"
+			android:layout_gravity="center"
+			android:hint="Change your password..."
+			android:inputType="textPassword"
+			android:textSize="42sp"
+			android:fontFamily="@font/sm_light"
+			android:textColor="#FFFFFF"
+			android:id="@+id/etchangepassword"/>
+		<LinearLayout
+			android:orientation="horizontal"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:layout_marginTop="20dp"
+			android:layout_marginBottom="10dp">
+			<Button
+				android:layout_width="125dp"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="23dp"
+				android:layout_marginRight="10dp"
+				android:backgroundTint="#FFFFFF"
+				android:text="CANCEL"
+				android:fontFamily="@font/sm_medium"
+				android:textSize="25sp"
+				android:textColor="#E08040"
+				android:stateListAnimator="@null"
+				android:id="@+id/btcloseedit"/>
+			<Button
+				android:layout_width="185dp"
+				android:layout_height="wrap_content"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="20dp"
+				android:backgroundTint="#FFFFFF"
+				android:text="SAVE CHANGES"
+				android:fontFamily="@font/sm_medium"
+				android:textSize="25sp"
+				android:textColor="#E08040"
+				android:stateListAnimator="@null"
+				android:id="@+id/btedit"/>
+		</LinearLayout>
+		<Button
+			android:layout_width="330dp"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:layout_marginBottom="40dp"
+			android:backgroundTint="#FFFFFF"
+		   android:text="UNREGISTER"
+			android:fontFamily="@font/sm_medium"
+			android:textSize="25sp"
+			android:textColor="#E08040"
+			android:stateListAnimator="@null"
+			android:id="@+id/btunregister"/>
+</LinearLayout>
