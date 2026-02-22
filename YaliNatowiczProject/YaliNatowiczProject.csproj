@@ -170,13 +170,10 @@
     <AndroidResource Include="Resources\drawable\red4.png" />
   </ItemGroup>
   <ItemGroup>
-    <AndroidResource Include="Resources\drawable\right_branch.png" />
+    <AndroidResource Include="Resources\drawable\branch_right.png" />
   </ItemGroup>
   <ItemGroup>
-    <AndroidResource Include="Resources\drawable\left_branch.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <AndroidResource Include="Resources\drawable\monkey_left.png" />
+    <AndroidResource Include="Resources\drawable\branch_left.png" />
   </ItemGroup>
   <ItemGroup>
     <AndroidResource Include="Resources\drawable\spikes_left.png" />
@@ -195,21 +192,18 @@
     <AndroidResource Include="Resources\raw\Slide.wav" />
   </ItemGroup>
   <ItemGroup>
-    <AndroidResource Include="Resources\drawable\monkey_0.png" />
-  </ItemGroup>
-  <ItemGroup>
     <AndroidResource Include="Resources\drawable\banana.png" />
   </ItemGroup>
   <ItemGroup>
-    <AndroidResource Include="Resources\drawable\on_left_0.png" />
-    <AndroidResource Include="Resources\drawable\left_jump_1.png" />
-    <AndroidResource Include="Resources\drawable\left_jump_2.png" />
-    <AndroidResource Include="Resources\drawable\left_jump_4.png" />
-    <AndroidResource Include="Resources\drawable\left_jump_5.png" />
-    <AndroidResource Include="Resources\drawable\left_jump_6.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_onbranch_0.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_jump_1.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_jump_2.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_jump_4.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_jump_5.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_jump_6.png" />
   </ItemGroup>
   <ItemGroup>
-    <AndroidResource Include="Resources\drawable\left_jump_3.png" />
+    <AndroidResource Include="Resources\drawable\monkey_anim_jump_3.png" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath)\Xamarin\Android\Xamarin.Android.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.

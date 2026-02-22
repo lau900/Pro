@@ -20,7 +20,7 @@ namespace YaliNatowiczProject
         public class SoundHelper
         {
             private readonly SoundPool soundPool;
-            private readonly int jumpSoundId, landSoundId, lostSoundId, slideSoundId, selectSoundId;
+            private readonly int jumpSoundId, landSoundId, lostSoundId, slideSoundId, selectSoundId, pickUpSoundId;
             private int slideStreamId;
             private float volume;
             public SoundHelper(Context context, float initialVolume)
@@ -36,11 +36,12 @@ namespace YaliNatowiczProject
                     .SetAudioAttributes(audioAttributes)
                     .Build();
 
-                jumpSoundId = soundPool.Load(context, Resource.Raw.Jump1, 1);
-                landSoundId = soundPool.Load(context, Resource.Raw.Land1, 1);
+                jumpSoundId = soundPool.Load(context, Resource.Raw.Jump2, 1);
+                landSoundId = soundPool.Load(context, Resource.Raw.Land2, 1);
                 lostSoundId = soundPool.Load(context, Resource.Raw.Lost, 1);
                 slideSoundId = soundPool.Load(context, Resource.Raw.Slide, 1);
                 selectSoundId = soundPool.Load(context, Resource.Raw.Select, 1);
+                pickUpSoundId = soundPool.Load(context, Resource.Raw.PickUp2, 1);
             }
             public void UpdateVolume(float newVolume)
             {

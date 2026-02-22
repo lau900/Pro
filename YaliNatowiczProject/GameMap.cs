@@ -55,7 +55,6 @@ namespace YaliNatowiczProject
             this.difficulty = difficulty;
             this.sound = sound;
             mapDY = initialMapDY;
-
             bgBitmap = BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.bg_green);
             spikesLeft = BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.spikes_left);
             spikesRight = BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.spikes_right);
@@ -148,7 +147,7 @@ namespace YaliNatowiczProject
                     map[y, x].SetSpike();
                 if (map[y, x] != null && !map[y, x].IsSpike)
                     if (y % 5 == 2)
-                        map[y, x].SetBanana();
+                        map[y, x].SetBanana(true);
             }
             else
             {
@@ -156,7 +155,7 @@ namespace YaliNatowiczProject
                     map[y, x].SetSpike();
                 if (map[y, x] != null && !map[y, x].IsSpike)
                     if (y % 5 == 2)
-                        map[y, x].SetBanana();
+                        map[y, x].SetBanana(true);
             }
         }
         private bool PlayerHitSpike() // במקום לבדוק עם איקס של שחקן שווה לאיקס של כמה תיילים, לבדוק טווח איקסים של שחקן עבור טייל אחד.
@@ -169,6 +168,28 @@ namespace YaliNatowiczProject
                 Tile tile = map[tileY, tileX];
                 Tile tile2 = map[tileY, tileX + 1];
                 return tile != null && tile.IsSpike || tile2 != null && tile2.IsSpike;
+            }
+            return false;
+        }
+        private bool PlayerGathersB() // במקום לבדוק עם איקס של שחקן שווה לאיקס של כמה תיילים, לבדוק טווח איקסים של שחקן עבור טייל אחד.
+        {
+            int tileY = GetPlayerTileY();
+            int tileX = monkey.GetX() / tileSize;
+
+            if (tileY >= 0 && tileY < height && tileX >= 0 && tileX < width - 1)
+            {
+                Tile tile = map[tileY, tileX];
+                Tile tile2 = map[tileY, tileX + 1];
+                if(tile != null && tile.IsBanana)
+                {
+                    score += 50;
+                    tile.SetBanana(false);
+                }
+                else if(tile2 != null && tile2.IsBanana)
+                {
+                    score += 50;
+                    tile2.SetBanana(false);
+                }
             }
             return false;
         }
@@ -294,6 +315,7 @@ namespace YaliNatowiczProject
             animate = false;
             handler.RemoveCallbacksAndMessages(null);
 
+            sound.StopSlide();
             sound.PlayLost();
 
             var editor = sp.Edit();
@@ -335,6 +357,7 @@ namespace YaliNatowiczProject
 
         private void OpenExitDialog()
         {
+            sound.StopSlide();
             sound.PlaySelect();
             this.animate = false;
             pauseDialog = new Dialog(Context);

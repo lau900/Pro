@@ -1,5 +1,6 @@
 ﻿//******Inheritance, Polymorphism ?!*************
-using Android.Graphics;    // Bitmap
+using Android.Graphics;
+using System;    // Bitmap
 
 namespace YaliNatowiczProject
 {
@@ -21,10 +22,10 @@ namespace YaliNatowiczProject
             if(TileType == 'l' || TileType == 'r')
                 IsSpike = true;
         }
-        public void SetBanana()
+        public void SetBanana(bool isBanana)
         {
             if (TileType == 'l' || TileType == 'r')
-                IsBanana = true;
+                IsBanana = isBanana;
         }
     }
 }

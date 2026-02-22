@@ -28,13 +28,13 @@ namespace YaliNatowiczProject
         {
             this.context = context;
             bitmaps = new Bitmap[]{
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.on_left_0),
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.left_jump_1),
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.left_jump_2),
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.left_jump_3),
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.left_jump_4),
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.left_jump_5),
-            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.left_jump_6)};
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_onbranch_0),
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_jump_1),
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_jump_2),
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_jump_3),
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_jump_4),
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_jump_5),
+            BitmapFactory.DecodeResource(context.Resources, Resource.Drawable.monkey_anim_jump_6)};
             idleBitmap = bitmaps[0];
             x = initialX;
             y = initialY;
